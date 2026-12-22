@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Talk2Type 下载 · Mac 中文语音输入、精炼改写与个人词典</title>
+<meta name="description" content="下载 Talk2Type 0.2.0 macOS 测试版。轻按右 Option 说话，回车后输入。中文语音本机转写，支持个人词典和可选的在线精炼改写。适用于 Apple Silicon，尚未通过 Apple 公证。">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#f7faf9">
+<link rel="canonical" href="https://matthew-ymz.github.io/talk2type-download/">
+<link rel="icon" href="talk2type.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Talk2Type · 在 Mac 上把口述整理成稿">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://matthew-ymz.github.io/talk2type-download/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:description" content="本机中文听写、个人词典和在线精炼改写。下载未公证的 0.2.0 测试版。">
+<meta property="og:image" content="https://matthew-ymz.github.io/talk2type-download/desk.png">
+<meta property="og:image:alt" content="Talk2Type 听写主窗口，示例原话与分条成稿">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Talk2Type","operatingSystem":"macOS 26+ (Apple Silicon)","applicationCategory":"ProductivityApplication","softwareVersion":"0.2.0","inLanguage":"zh-CN","url":"https://matthew-ymz.github.io/talk2type-download/","image":"https://matthew-ymz.github.io/talk2type-download/talk2type.png","downloadUrl":"https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.2.0/Talk2Type-0.2.0-macOS-arm64.dmg","description":"Mac 中文语音输入、个人词典和可选 AI 改写。尚未通过 Apple 公证的测试版。"}
+</script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="./" aria-label="Talk2Type 首页"><img src="talk2type.png" width="42" height="42" alt="">Talk2Type</a>
+  <nav aria-label="导航"><a href="#start">使用方法</a><a href="#faq">常见问题</a><a class="readme" href="https://github.com/Matthew-ymz/talk2type-download#readme">新手教程 ↗</a></nav>
+</header>
+<main>
+  <section class="hero wrap" id="download">
+    <div class="intro">
+      <div class="version"><span></span> Talk2Type 0.2.0 <b>·</b> Mac 测试版</div>
+      <h1>随口说几句<br>整理成<em>清晰的文字</em></h1>
+      <p class="sub">轻按右 Option，说完按回车，文字就出现在光标处。用个人词典记住常说的名字，也可以让 AI 去掉口头语，把几件事分条写清。</p>
+      <p class="compat">Apple Silicon <i></i> macOS 26 或更高版本</p>
+      <div class="cta">
+        <a class="download" href="https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.2.0/Talk2Type-0.2.0-macOS-arm64.dmg">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 Mac 测试版
+        </a>
+        <a href="#verify" id="check-link">校验文件 <span>↓</span></a>
+      </div>
+      <div class="warning"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 1.5 21h21L12 3Zm0 6v5m0 3v.3"/></svg><span><strong>未经 Apple 公证</strong>，macOS 可能阻止打开。<br>DMG · 2.0 MiB · <a href="#install">安装说明</a></span></div>
+    </div>
+    <figure class="showcase" aria-label="Talk2Type 界面预览">
+      <div class="wallpaper">
+        <div class="glass">
+          <div class="macbar" aria-hidden="true"><i></i><i></i><i></i><span>Talk2Type</span></div>
+          <img id="screen" src="desk.png" alt="Talk2Type 原话与精炼成稿对照，使用模拟口述">
+        </div>
+        <img class="strip" src="bubble.png" width="342" height="46" alt="悬浮条显示收音状态、时长和结束按钮">
+      </div>
+      <figcaption><div class="switch" role="group" aria-label="切换预览">
+        <button type="button" data-view="desk" aria-pressed="true">听写改写</button>
+        <button type="button" data-view="history" aria-pressed="false">历史记录</button>
+        <button type="button" data-view="words" aria-pressed="false">个人词典</button>
+      </div><a id="zoom" href="desk.png" target="_blank" rel="noopener">查看大图 ↗</a></figcaption>
+    </figure>
+  </section>
+  <section id="start" class="wrap steps">
+    <h2>第一次听写</h2>
+    <div class="steps-grid">
+      <article><h3><b>01</b> 选好输入位置</h3><p>在偏好设置里开启麦克风和辅助功能。点进聊天框、文档，或直接在 Talk2Type 主窗口里试一句。</p></article>
+      <article><h3><b>02</b> 轻按右侧 <kbd>⌥ Option</kbd></h3><p>松开按键，看到麦克风和计时后开始说话。停顿时也会继续听。按 <kbd>Esc</kbd> 取消，当前录音作废。</p></article>
+      <article><h3><b>03</b> 回车结束并输入</h3><p>按 <kbd>↩ 回车</kbd> 或点悬浮条的“结束”。本机完成转写后，可选在线精炼。想赶快输入，可以先用本机稿。</p></article>
+    </div>
+    <p class="extra">经常听错同一个词？在成稿中改正，点“保存修改”，确认后加入个人词典。下次听写会自动替换。<a href="https://github.com/Matthew-ymz/talk2type-download#readme">查看完整教程 ↗</a></p>
+  </section>
+  <section class="wrap info" id="faq">
+    <div><h2>下载与使用</h2><p>测试版适用于搭载 Apple 芯片的 Mac。<br>暂不提供 Intel、Windows 或手机版本。</p></div>
+    <div class="faq">
+      <details id="install"><summary>如何安装？为什么 Mac 可能拦截？</summary>
+        <p>打开 DMG，将 Talk2Type 拖入“应用程序”，推出磁盘映像后启动。升级时先等听写和改写结束，退出旧版后再替换。</p>
+        <p>该测试版使用本地开发签名，尚未通过 Apple 公证。请核对来源和校验值。若系统阻止打开，请先阅读 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明 ↗</a>，不确定来源时请勿运行。</p>
+      </details>
+      <details id="verify"><summary>如何核对下载文件的 SHA-256？</summary>
+        <p>将 <a href="https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.2.0/Talk2Type-0.2.0-macOS-arm64.dmg.sha256">校验文件</a> 和安装包放到同一目录，进入该目录后在终端执行以下命令。</p>
+        <code>shasum -a 256 -c Talk2Type-0.2.0-macOS-arm64.dmg.sha256</code>
+        <p>看到 OK 表示文件与发布的校验值一致。校验不能代替 Apple 公证。</p>
+        <code>a2353793f3c64d24d44c65fea555193c4664332e26ce8f26aaa98a1fff2776f3</code>
+      </details>
+      <details id="engines"><summary>不登录能用吗？怎么开启精炼改写？</summary>
+        <p>全新安装默认“仅本机”，可使用中文听写、基础清理和个人词典。要像预览中那样提炼多项内容，请安装并登录一种命令行工具，在听写页选择对应引擎。服务权限和用量以账号为准。</p>
+        <p class="providers"><a href="https://developers.openai.com/codex/cli/">Codex ↗</a> <a href="https://antigravity.google/docs/cli/overview">Antigravity ↗</a> <a href="https://www.codebuddy.cn/docs/cli/overview">WorkBuddy Code ↗</a></p>
+        <p>简单短句一般直接输入。在线改写超时或没通过核对时，使用本机清理的结果。改写可能出错，发送前请检查人名、否定和数字。</p>
+      </details>
+      <details id="privacy"><summary>语音、词典和历史记录会发到哪里？</summary>
+        <p>语音在本机内存中处理。选择在线服务后，需改写的本句文字（包括应用词典后的写法）会交给所选服务。应用不会上传整份历史和词典，命令行工具和服务商可能保存会话。敏感内容请选择仅本机。</p>
+        <p>默认在本机保留最近 100 条原话与成稿，可以关闭、逐条删除或清空。个人词典单独管理。</p>
+      </details>
+      <details><summary>快捷键没有反应，或文字没有粘贴怎么办？</summary><p>确认系统已装简体中文语音资源，并已允许麦克风和辅助功能。若快捷键冲突，可换右 Control。处理期间请保持焦点。未能粘贴时，可在菜单栏点“复制上一句”，或从历史记录取回。</p></details>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© 2026 Matthew-ymz · Talk2Type</span><a href="https://github.com/Matthew-ymz/talk2type-download/releases">版本记录 ↗</a></footer>
+<script>
+const screenImage=document.getElementById('screen');
+const descriptions={desk:screenImage.alt,history:'在本机搜索原话、修改成稿和重新改写',words:'个人词典中的示例纠错词'};
+const choices=document.querySelectorAll('[data-view]');
+for(const button of choices) button.addEventListener('click',()=>{
+ const view=button.dataset.view;
+ for(const b of choices)b.setAttribute('aria-pressed',String(b===button));
+ screenImage.src=view+'.png';screenImage.alt=descriptions[view];
+ document.getElementById('zoom').href=screenImage.src;
+ document.querySelector('.strip').hidden=view!=='desk';
+});
+function reveal(){
+ const target=document.getElementById(location.hash.slice(1));
+ if(target && target.tagName==='DETAILS'){target.open=true;target.scrollIntoView({block:'center'});}
+}
+addEventListener('hashchange',reveal);addEventListener('load',reveal);
+for(const link of document.querySelectorAll('a[href^="#"]'))link.addEventListener('click',()=>{if(link.hash===location.hash)reveal()});
+</script>
+</body></html>
