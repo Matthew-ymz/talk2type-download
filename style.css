@@ -89,3 +89,7 @@ figcaption{gap:8px;flex-wrap:wrap}
 @media(max-width:860px){.changes-grid{grid-template-columns:1fr;gap:21px;margin-top:24px}}
 @media(max-width:540px){.switch{gap:0}.switch button{padding:6px 5px}.version{gap:7px;font-size:13px}.changes-grid h3{font-size:16px}.changes-grid p{font-size:14px}}
 @media(max-width:370px){.switch{width:100%;justify-content:space-between}#zoom{margin-left:auto}.version{flex-wrap:wrap}}
+.terms{margin:16px 0 0;font-size:14px;line-height:1.7;color:#364b58}
+.terms a{font-weight:550;text-decoration:underline;text-underline-offset:3px}
+.changes .extra{margin-top:16px}
+@media(max-width:540px){.terms{font-size:13px}}

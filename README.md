@@ -1,8 +1,18 @@
-# Talk2Type 0.3.0 · Mac 测试版
+# Talk2Type 0.3.1 · Mac 测试版
 
-[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.3.0 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.3.0) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
+[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.3.1 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.3.1) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
 
 适用于 Apple Silicon 和 macOS 26 或更高版本。本地签名测试版，未经 Apple 公证。升级前请先退出旧版。
+
+## 软件许可
+
+© 2026 Matthew-ymz。Talk2Type 自 0.3.1 版起，自有软件采用 [PolyForm Strict License 1.0.0](LICENSE)。使用前请阅读并同意许可条款。允许非商业用途，以及教育机构、公共研究机构等条款列明的机构使用。超出许可范围的商业用途需另行取得授权。
+
+本许可不授予修改软件、制作衍生作品或再分发软件的权利。请分享[官方下载页](https://matthew-ymz.github.io/talk2type-download/)，不要转发或转售安装包。本许可不规定用户自行创作的听写内容的权属。
+
+在应用菜单中选择「Talk2Type → 软件许可…」可离线查看英文原文。应用资源和 DMG 根目录均含 LICENSE.txt。第三方组件和服务适用各自条款。
+
+[官方英文原文](https://polyformproject.org/licenses/strict/1.0.0)
 
 ## 第一步　准备听写
 
