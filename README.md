@@ -1,10 +1,12 @@
-# Talk2Type 0.9.1 · Mac 测试版
+# Talk2Type 0.9.2 · Mac 测试版
 
-[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.9.1 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.9.1) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
+[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.9.2 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.9.2) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
 
 适用于 Apple Silicon 和 macOS 26 或更高版本。本地签名测试版，未经 Apple 公证。升级前请先退出旧版。
 
-## 0.9.1 更新
+## 0.9.2 更新
+
+播放器没有暂停时，Talk2Type 可以在听写期间临时静音。收音结束或取消后立即恢复原来的静音状态。此功能默认开启，影响默认输出设备上的所有声音，可以在偏好设置中单独关闭。
 
 听写页可以在 Codex 和 WorkBuddy 之间切换。也可以在偏好设置里设置剩余额度，达到条件时自动改用 WorkBuddy。默认不自动切换。WorkBuddy 使用 Apple 离线转写，只在线润色文字。
 
@@ -40,7 +42,9 @@
 
 先点要输入的地方。轻按右 Option 并松开，看到麦克风图标和计时后再说话。停顿不会自动结束。按回车或点「结束」转写并输入，按 Esc 取消。与其他快捷键冲突时可改用右 Control。
 
-应用会先尝试暂停音视频，再打开麦克风。请等悬浮条出现麦克风和计时后再说话。听写结束后不会自动续播。可在「偏好设置」关闭「开始听写时暂停音视频」。部分网页和播放器不响应暂停指令。
+Talk2Type 会先尝试暂停音视频，再打开麦克风。若仍检测到音频输出且无法确认播放已暂停，会临时静音当前默认输出设备，悬浮条上会出现带斜线的扬声器。静音会影响该设备上的所有声音，包括通话和通知。没有暂停的视频仍会继续播放。
+
+按回车、点「结束」或取消时，应用会立即恢复原来的静音状态，无需等待转写。原本静音的设备会保持静音，已暂停的视频不会自动续播。部分外接设备不支持系统静音。在偏好设置中可以单独关闭「暂停后仍有音频输出时临时静音」，关闭「开始听写时暂停音视频」则两项都不执行。
 
 听写完成后，应用自动把成稿复制到剪贴板，并粘贴到当时光标所在的输入框。选中的文字会被替换。成稿会覆盖剪贴板原来的内容，保留到下一次复制。比如在邮件里开始听写，等候时点进聊天框，成稿就会粘贴到聊天框。请留意光标位置，按 Esc 可以取消。手动粘贴到「原话」里改写的内容只在 Talk2Type 内显示。
 
