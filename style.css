@@ -47,8 +47,8 @@ h1 em{color:#007c70;font-style:normal}
 #screen{width:100%;display:block;aspect-ratio:920/616;object-fit:cover;object-position:top}
 .strip{z-index:2;position:absolute;bottom:3.5%;left:50%;width:51%;height:auto;transform:translateX(-50%);filter:drop-shadow(0 6px 9px #001d3480)}
 figcaption{margin-top:17px;font-size:13px}
-.switch{gap:4px}
-.switch button{padding:6px 14px;border:0;background:transparent;color:#586978;border-radius:9px;font-weight:550}
+.switch{gap:4px;flex-wrap:wrap}
+.switch button{padding:6px 10px;border:0;background:transparent;color:#586978;border-radius:9px;font-weight:550}
 .switch button[aria-pressed=true]{background:#def3ed;color:#006357}
 .switch button:hover{color:#006357}
 h2{font-size:clamp(26px,2.4vw,34px);line-height:1.35;letter-spacing:-.035em}
@@ -93,3 +93,6 @@ figcaption{gap:8px;flex-wrap:wrap}
 .terms a{font-weight:550;text-decoration:underline;text-underline-offset:3px}
 .changes .extra{margin-top:16px}
 @media(max-width:540px){.terms{font-size:13px}}
+
+@media(max-width:1090px){#zoom{margin-left:auto}.switch button{padding-inline:6px}}
+@media(max-width:540px){.switch{width:100%;justify-content:space-between}.switch button{padding-inline:4px}.version{flex-wrap:wrap}}
