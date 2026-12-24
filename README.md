@@ -1,16 +1,14 @@
-# Talk2Type 0.9.2 · Mac 测试版
+# Talk2Type 0.10.0 · Mac 测试版
 
-[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.9.2 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.9.2) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
+[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.10.0 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.10.0) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
 
 适用于 Apple Silicon 和 macOS 26 或更高版本。本地签名测试版，未经 Apple 公证。升级前请先退出旧版。
 
-## 0.9.2 更新
+## 0.10.0 更新
 
-播放器没有暂停时，Talk2Type 可以在听写期间临时静音。收音结束或取消后立即恢复原来的静音状态。此功能默认开启，影响默认输出设备上的所有声音，可以在偏好设置中单独关闭。
+默认使用 Apple 语音资源。需要 Qwen3 时，在「偏好设置 → 离线语音识别」点「下载 Qwen3」，首次下载约 4.20 GB，可暂停后继续。安装完成后可选「Qwen3 离线听写」「Qwen3 + Codex」或「Qwen3 + WorkBuddy」。
 
-听写页可以在 Codex 和 WorkBuddy 之间切换。也可以在偏好设置里设置剩余额度，达到条件时自动改用 WorkBuddy。默认不自动切换。WorkBuddy 使用 Apple 离线转写，只在线润色文字。
-
-支持中英文双路识别、收音前尝试暂停音视频和成稿自动粘贴。选择「Codex 听写」会上传录音。处理敏感内容请选「离线整理」。
+[安装步骤](https://matthew-ymz.github.io/talk2type-download/#qwen) · [查看匹配的模型版本](https://huggingface.co/mlx-community/Qwen3-ASR-1.7B-bf16) · [单独下载 BF16 权重（4.08 GB）](https://huggingface.co/mlx-community/Qwen3-ASR-1.7B-bf16/resolve/e1f6c266914abc5a46e8756e02580f834a6cf8a7/model.safetensors?download=true)
 
 ## 软件许可
 
@@ -26,17 +24,27 @@
 
 在偏好设置中允许麦克风和辅助功能。需要 macOS 26 或更高版本、Apple 芯片和已安装的简体中文语音资源。刚授权后若系统要求重启，请按 ⌘Q 退出后重新打开。关闭主窗口仍可听写，点 Dock 图标可重新打开。
 
-在听写页右上角选择听写方式。全新安装默认使用「离线整理」。在线服务需要单独安装对应的命令行工具并登录。用 ChatGPT 账号登录 [Codex CLI](https://developers.openai.com/codex/cli/)，WorkBuddy 使用 [codebuddy](https://www.codebuddy.cn/docs/cli/overview)，Antigravity 使用 [agy](https://antigravity.google/docs/cli/overview)。
+新安装默认使用 Apple 离线识别，应用不会自动下载 Qwen3。需要在线润色时，请先安装并登录相应的命令行工具，可选 [Codex CLI](https://developers.openai.com/codex/cli/)、[codebuddy](https://www.codebuddy.cn/docs/cli/overview) 或 [agy](https://antigravity.google/docs/cli/overview)。在听写页右上角选择听写方式。用 Codex 时，请先用 ChatGPT 账号登录官方 Codex CLI。
+
+### 选装 Qwen3
+
+在「偏好设置 → 离线语音识别」点「下载 Qwen3」，确认后开始安装。Qwen3-ASR 1.7B 的 BF16 模型来自 Hugging Face 的 MLX 社区，约 4.08 GB。独立运行环境来自 GitHub 和 PyPI，约 120 MB。首次共下载约 4.20 GB，请预留至少 5 GB 磁盘空间。无需另装 Python 或输入 API 密钥。
+
+安装时可以点「暂停安装」。点「继续安装」会检查已经下载的分段，只补齐缺少或损坏的分段。如果已下载匹配的权重，点「导入已有权重…」，选中 model.safetensors。应用会校验并复制文件，不改动原件。导入时仍需联网下载运行环境和缺少的配置，最多约 125 MB。
+
+安装完成后选「Qwen3 离线听写」即可在 Mac 上转写。想继续用 Apple，在同一位置切回即可。点「移除 Qwen3…」可将应用下载的文件移到废纸篓，历史和个人词典会保留。手动配置的旧环境不会被移除。
 
 「Codex 听写」在你按下结束后把录音发给 Codex。一次请求返回原话和成稿。默认使用 GPT-6.3 Astra，推理强度为中。点右上角的模型名，或进入「偏好设置 → Codex 模型」更换模型和推理强度。听写只列出支持音频的模型。想少等一会儿可选低档。偏好设置里还有「加速听写（Fast）」，需要模型和账号支持。它不改变推理强度，个人套餐通常消耗约两倍额度，默认关闭。
 
-「Codex 仅润色」由 Apple 离线转写，只有需要改写的文字会发给 Codex。默认用 GPT-6 Luna 低档。这个文字模型也用于在应用里手动改写。Antigravity 也只接收文字。
+安装 Qwen3-ASR 1.7B 后，在「偏好设置 → 离线语音识别」选择 Qwen3 或 Apple。Qwen3 可以在这台 Mac 上识别中英文混说。录音开始时加载模型，空闲 5 分钟后释放。若转写失败或录音超过 10 分钟，会用 Apple 重新识别同一段录音。
 
-想省 Codex 额度，在听写页点「切到 WorkBuddy」，或在菜单栏选「WorkBuddy 听写」。请用同一腾讯账号登录 WorkBuddy 和 codebuddy。Apple 在这台 Mac 上识别录音，WorkBuddy 的 HY4 Flash Free 润色文字，也会处理短句。开启术语核对后，可随文字附上最多 6 个候选词。录音不会发给腾讯，不调用付费音频转写工具。点「切回 Codex」即可恢复之前的方式。
+「Qwen3 + Codex」先用 Qwen3 转写。选 Apple 时，这一项叫「Codex 仅润色」。只有需要改写的文字会发给 Codex。默认用 GPT-6 Luna 低档。这个文字模型也用于在应用里手动改写。Antigravity 也只接收文字。
+
+想省 Codex 额度，在听写页点「切到 WorkBuddy」，或在菜单栏选「WorkBuddy 听写」。安装 Qwen3 后，选项叫「Qwen3 + WorkBuddy」。请用同一腾讯账号登录 WorkBuddy 和 codebuddy。Qwen3 或 Apple 在这台 Mac 上识别录音，WorkBuddy 的 HY4 Flash Free 润色文字，也会处理短句。开启术语核对后，可随文字附上最多 6 个候选词。录音不会发给腾讯，不调用付费音频转写工具。点「切回 Codex」即可恢复之前的方式。
 
 要自动切换，使用 Codex 时打开「偏好设置 → Codex 额度紧张时改用 WorkBuddy」。例如选择「剩余 ≤ 10%」，任一用量周期剩余不超过 10% 时，这次听写或手动改写交给 WorkBuddy。之后检查到额度恢复，自动用回 Codex。默认不自动切换。无法确认额度、网络异常或已提交的请求失败时，会改用离线稿。
 
-「离线整理」完全在这台 Mac 上处理录音和文字。口述敏感内容前请先切换到这个选项。请勿口述密码。
+「Qwen3 离线听写」和 Apple 的「离线整理」完全在这台 Mac 上处理录音和文字。口述敏感内容前请先切换到这个选项。请勿口述密码。
 
 ## 第二步　说一段话
 
@@ -54,7 +62,7 @@ Talk2Type 会先尝试暂停音视频，再打开麦克风。若仍检测到音�
 
 Codex 听写会使用 ChatGPT 订阅额度。按回车前只做收音和连接准备。结束后在内存里压缩录音再发送，编码失败时使用原始 WAV。服务商和命令行工具可能保留请求记录。等待时点「改用离线」，应用会用同一段录音重新识别。已经发送的录音无法撤回。
 
-未登录、无法确认订阅额度、模型不可用或超时，应用会改用 Apple 识别和离线整理。录音超过 10 分钟时整段走离线，不截断。听写时，数字、否定或术语等出现差异会提示「待核对」，润色稿仍会自动复制和粘贴。只有拿不到可用润色稿时，才用转写原话做离线整理并自动输入。开启历史记录后可以回看原话和成稿。请在发出消息前核对重要信息。
+未登录、无法确认订阅额度、模型不可用或超时，应用会使用选定的离线识别器和离线整理。录音超过 10 分钟时整段走离线，不截断。听写时，数字、否定或术语等出现差异会提示「待核对」，润色稿仍会自动复制和粘贴。只有拿不到可用润色稿时，才用转写原话做离线整理并自动输入。开启历史记录后可以回看原话和成稿。请在发出消息前核对重要信息。
 
 选择只发文字的方式时，简单短句一般直接输入。改写超过 6,000 字时只做离线整理。等待在线改写时，点「先用离线稿」可跳过等待。
 
@@ -74,7 +82,7 @@ Codex 听写会使用 ChatGPT 订阅额度。按回车前只做收音和连接�
 
 在「个人词典 → 识别术语」里每行输入一个正确写法。Codex 听写默认不附带术语表。如果常说项目名或英文缩写，可以在偏好设置中开启「随录音发送识别术语」。开启后每次会附上列表前 12 个词，先把最常用的词放在前面。已保存的纠错规则仍由这台 Mac 执行。
 
-Apple 离线转写可使用普通话和美式英语双路识别。系统缺少英文资源时只用中文识别。开启「用个人词典辅助 Apple 语音识别」后，最多选 60 个短词，结合光标附近出现的词和历史使用次数排序。关闭历史时不增加使用次数。
+Apple 离线转写可使用普通话和美式英语双路识别。系统缺少英文资源时，Apple 只用中文识别。开启「用个人词典辅助离线语音识别」后，Qwen3 最多参考 32 个短词，Apple 最多参考 60 个，结合光标附近出现的词和历史使用次数排序。关闭历史时不增加使用次数。
 
 在「改写与学习」可以分别关闭应用适配、窗口标题、光标邻文、语音提示和自动学习。应用类型和窗口标题用于区分聊天、代码、文稿和邮件。参考邻文时只请求光标前 100、后 48 个 UTF-16 单位以内的文字。应用在这台 Mac 上判断是否正在写列表、续写句子或沿用英文大小写。提供给改写模型的是风格要求和当前口述，不附带窗口标题或邻文原文。
 

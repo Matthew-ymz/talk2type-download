@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Talk2Type 下载 · Mac 中英文听写、自动粘贴与个人词典</title>
-<meta name="description" content="下载 Talk2Type 0.9.2 macOS 测试版。轻按右 Option 说话，回车后输入。支持中英文混说、自动粘贴、Codex 听写和 WorkBuddy 润色。适用于 Apple Silicon，尚未通过 Apple 公证。">
+<meta name="description" content="下载 Talk2Type 0.10.0 macOS 测试版。轻按右 Option 说话，回车后输入。可选装 Qwen3-ASR 1.7B 离线识别中英文，支持自动粘贴、Codex 听写和 WorkBuddy 润色。适用于 Apple Silicon，尚未通过 Apple 公证。">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#f7faf9">
 <link rel="canonical" href="https://matthew-ymz.github.io/talk2type-download/">
 <link rel="icon" href="talk2type.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=0.9.2">
+<link rel="stylesheet" href="style.css?v=0.10.0">
 <meta property="og:title" content="Talk2Type · 在 Mac 上把口述整理成稿">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://matthew-ymz.github.io/talk2type-download/">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:description" content="中英文可以一起说。用 Codex 听写，或由 Mac 转写、WorkBuddy 润色。下载未公证的 0.9.2 测试版。">
-<meta property="og:image" content="https://matthew-ymz.github.io/talk2type-download/desk.png?v=0.9.2">
+<meta property="og:description" content="中英文可以一起说。可选装 Qwen3-ASR 1.7B，录音留在 Mac 上。下载未公证的 0.10.0 测试版。">
+<meta property="og:image" content="https://matthew-ymz.github.io/talk2type-download/desk.png?v=0.10.0">
 <meta property="og:image:alt" content="Talk2Type 听写主窗口，示例原话与分条成稿">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Talk2Type","operatingSystem":"macOS 26+ (Apple Silicon)","applicationCategory":"ProductivityApplication","softwareVersion":"0.9.2","license":"https://polyformproject.org/licenses/strict/1.0.0","inLanguage":"zh-CN","url":"https://matthew-ymz.github.io/talk2type-download/","image":"https://matthew-ymz.github.io/talk2type-download/talk2type.png","downloadUrl":"https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.9.2/Talk2Type-0.9.2-macOS-arm64.dmg","description":"Mac 中英文听写、自动粘贴、个人词典和可选的在线润色。尚未通过 Apple 公证的测试版。"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Talk2Type","operatingSystem":"macOS 26+ (Apple Silicon)","applicationCategory":"ProductivityApplication","softwareVersion":"0.10.0","license":"https://polyformproject.org/licenses/strict/1.0.0","inLanguage":"zh-CN","url":"https://matthew-ymz.github.io/talk2type-download/","image":"https://matthew-ymz.github.io/talk2type-download/talk2type.png","downloadUrl":"https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.10.0/Talk2Type-0.10.0-macOS-arm64.dmg","description":"Mac 中英文听写，可选装 Qwen3-ASR 1.7B，支持自动粘贴和在线润色。尚未通过 Apple 公证的测试版。"}
 </script>
 </head>
 <body>
@@ -30,46 +30,65 @@
 <main>
   <section class="hero wrap" id="download">
     <div class="intro">
-      <div class="version"><span></span> Talk2Type 0.9.2 <b>·</b> Mac 测试版 <a href="#changes">更新内容 ↓</a></div>
+      <div class="version"><span></span> Talk2Type 0.10.0 <b>·</b> Mac 测试版 <a href="#changes">更新内容 ↓</a></div>
       <h1>随口说几句<br>整理成<em>清晰的文字</em></h1>
-      <p class="sub">轻按右 Option，中英文可以一起说。说完按回车，成稿会自动粘贴到光标处。你可以离线听写，也可以用 Codex 或 WorkBuddy 去掉口头禅，把几件事分条写清楚。</p>
+      <p class="sub">轻按右 Option，说完按回车，成稿就会粘贴到光标处。默认用 Apple 离线识别。常在中文里夹着英文术语？可以选装 Qwen3，在 Mac 上直接转写。</p>
       <p class="compat">Apple Silicon <i></i> macOS 26 或更高版本</p>
       <div class="cta">
-        <a class="download" href="https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.9.2/Talk2Type-0.9.2-macOS-arm64.dmg">
+        <a class="download" href="https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.10.0/Talk2Type-0.10.0-macOS-arm64.dmg">
           <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>下载 Mac 测试版
         </a>
         <a href="#verify" id="check-link">校验文件 <span>↓</span></a>
       </div>
+      <p class="model-link"><a href="#qwen">选装 Qwen3 离线模型 ↓</a><span>安装包不含权重</span></p>
       <p class="terms">非商业使用 · 不授予修改或再分发权<br><a href="#license">查看 PolyForm Strict 1.0.0 许可</a></p>
-      <div class="warning"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 1.5 21h21L12 3Zm0 6v5m0 3v.3"/></svg><span><strong>未经 Apple 公证</strong>，macOS 可能阻止打开。<br>DMG · 2.52 MiB · <a href="#install">安装说明</a></span></div>
+      <div class="warning"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 1.5 21h21L12 3Zm0 6v5m0 3v.3"/></svg><span><strong>未经 Apple 公证</strong>，macOS 可能阻止打开。<br>DMG · 1.84 MiB · <a href="#install">安装说明</a></span></div>
     </div>
     <figure class="showcase" aria-label="Talk2Type 界面预览">
       <div class="wallpaper">
         <div class="glass">
           <div class="macbar" aria-hidden="true"><i></i><i></i><i></i><span>Talk2Type</span></div>
-          <img id="screen" src="desk.png?v=0.9.2" alt="Talk2Type 原话与精炼成稿对照，使用模拟口述">
+          <img id="screen" src="desk.png?v=0.10.0" alt="Qwen3 转写、Codex 润色，模拟口述与成稿对照">
         </div>
-        <img class="strip" src="bubble.png?v=0.9.2" width="342" height="46" alt="悬浮条显示麦克风、临时静音图标、时长和结束按钮">
+        <img class="strip" src="bubble.png?v=0.10.0" width="342" height="46" alt="悬浮条显示麦克风、临时静音图标、时长和结束按钮">
       </div>
       <figcaption><div class="switch" role="group" aria-label="切换预览">
         <button type="button" data-view="desk" aria-pressed="true">听写</button>
-        <button type="button" data-view="settings" aria-pressed="false">偏好设置</button>
+        <button type="button" data-view="settings" aria-pressed="false">下载模型</button>
         <button type="button" data-view="behavior" aria-pressed="false">改写与学习</button>
         <button type="button" data-view="history" aria-pressed="false">历史记录</button>
         <button type="button" data-view="words" aria-pressed="false">个人词典</button>
-      </div><a id="zoom" href="desk.png?v=0.9.2" target="_blank" rel="noopener">查看大图 ↗</a></figcaption>
+      </div><a id="zoom" href="desk.png?v=0.10.0" target="_blank" rel="noopener">查看大图 ↗</a></figcaption>
     </figure>
   </section>
   <section id="changes" class="wrap steps changes">
-    <h2>0.9.2 播放器没暂停，听写时也能临时静音</h2>
-    <p class="extra">Talk2Type 先尝试暂停播放，再打开麦克风。若仍检测到音频输出，会尝试临时静音。停下收音或按 Esc 取消时，立即恢复原来的静音状态。<a href="#mute">了解临时静音 ↓</a></p>
+    <h2 id="qwen">选装 Qwen3 离线听写</h2>
+    <p class="model-intro">使用 Apple 识别可以直接跳过这一步。Qwen3-ASR 1.7B 采用 MLX 社区的 BF16 权重，仅在你确认后下载。请预留至少 5 GB 空间。</p>
+    <div class="model-options">
+      <article>
+        <h3>在应用里安装 <small>推荐</small></h3>
+        <p>打开「偏好设置 → 离线语音识别」，点「下载 Qwen3」。模型和独立运行环境合计约 4.20 GB，无需手动配置 Python。支持断点续传。</p>
+        <a href="settings.png?v=0.10.0" target="_blank" rel="noopener">查看安装入口 ↗</a>
+      </article>
+      <article>
+        <h3>单独下载权重</h3>
+        <p>在偏好设置点「导入已有权重…」，选择下载的 model.safetensors。应用会校验并复制原文件，另需联网下载独立运行环境和缺少的配置，最多约 125 MB。</p>
+        <a id="weights" href="https://huggingface.co/mlx-community/Qwen3-ASR-1.7B-bf16/resolve/e1f6c266914abc5a46e8756e02580f834a6cf8a7/model.safetensors?download=true">下载 BF16 权重 · 4.08 GB ↗</a>
+      </article>
+    </div>
+    <details id="model-info"><summary>模型从哪里下载？怎么校验和移除？</summary>
+      <p>权重来自 <a href="https://huggingface.co/mlx-community/Qwen3-ASR-1.7B-bf16">Hugging Face 上的 MLX 社区 ↗</a>，基于<a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B">通义千问原模型 ↗</a>。独立 Python 环境来自 GitHub 和 PyPI。请使用匹配的 BF16 版本，其他量化格式不能直接导入。</p>
+      <p>应用会核对分段和完整文件的 SHA-256，试加载成功后启用。下面是 model.safetensors 的校验值。</p>
+      <code>2f080a3b769ae469aeaaa2dcb9e13a94141e54c9e6d5a7aa63392e0dc5a51789</code>
+      <p>安装完成后可以切回 Apple，或点「移除 Qwen3…」将应用下载的模型和运行环境移到废纸篓。手动导入的原件、历史记录和词典会保留。</p>
+    </details>
     <div class="changes-grid">
-      <article><h3>中文里夹着英文，也可以一起说</h3>
-        <p>安装简体中文和美式英语语音资源后，Apple 可以同时识别两种语言。常说的英文缩写和项目名，可以加到「个人词典」里。</p></article>
+      <article><h3>让录音和文字都留在 Mac 上</h3>
+        <p>在听写页选「Qwen3 离线听写」。常说的项目名和英文缩写可以加到「个人词典」里。转写失败时，会用 Apple 的语音资源重试。</p></article>
       <article><h3>用 Codex 一次完成转写和润色</h3>
         <p>选「Codex 听写」，按回车后才把录音发给 Codex。点听写页右上角的模型名，可以调整模型和推理强度。<a href="#privacy">了解哪些内容会上传</a></p></article>
       <article><h3>把 Codex 额度留给其他任务</h3>
-        <p>点「切到 WorkBuddy」，由 Apple 转写、WorkBuddy 润色文字。也可以在偏好设置中选择剩余多少额度时自动切换。<a href="#backup">设置自动切换 ↓</a></p></article>
+        <p>点「切到 WorkBuddy」，由 Qwen3 或 Apple 转写、WorkBuddy 润色文字。也可以在偏好设置中选择剩余多少额度时自动切换。<a href="#backup">设置自动切换 ↓</a></p></article>
       <article><h3>成稿自动粘贴，也留在剪贴板里</h3>
         <p>即使数字或术语需要核对，听写成稿仍会自动输入。在线处理超时或没有返回可用成稿时，会用离线稿继续输入。</p></article>
     </div>
@@ -77,7 +96,7 @@
   <section id="start" class="wrap steps">
     <h2>第一次听写</h2>
     <div class="steps-grid">
-      <article><h3><b>01</b> 选好输入位置</h3><p>在偏好设置里开启麦克风和辅助功能。点进聊天框、文档，或直接在 Talk2Type 主窗口里试一句。</p></article>
+      <article><h3><b>01</b> 选好输入位置</h3><p>先确认 Mac 上已安装简体中文语音资源，再允许麦克风和辅助功能。点进聊天框、文档，或直接在 Talk2Type 主窗口里试一句。</p></article>
       <article><h3><b>02</b> 轻按右侧 <kbd>⌥ Option</kbd></h3><p>松开按键，看到麦克风和计时后开始说话。停顿时也会继续听。按 <kbd>Esc</kbd> 取消，当前录音作废。</p></article>
       <article><h3><b>03</b> 回车结束并输入</h3><p>按 <kbd>↩ 回车</kbd> 或点悬浮条的“结束”。成稿会粘贴到当时选中的输入框，覆盖已选文字，并替换剪贴板里原来的内容。</p></article>
     </div>
@@ -91,15 +110,15 @@
         <p>该测试版使用本地开发签名，尚未通过 Apple 公证。请核对来源和校验值。若系统阻止打开，请先阅读 <a href="https://support.apple.com/zh-cn/102445">Apple 官方说明 ↗</a>，不确定来源时请勿运行。</p>
       </details>
       <details id="verify"><summary>如何核对下载文件的 SHA-256？</summary>
-        <p>将 <a href="https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.9.2/Talk2Type-0.9.2-macOS-arm64.dmg.sha256">校验文件</a> 和安装包放到同一目录，进入该目录后在终端执行以下命令。</p>
-        <code>shasum -a 256 -c Talk2Type-0.9.2-macOS-arm64.dmg.sha256</code>
+        <p>将 <a href="https://github.com/Matthew-ymz/talk2type-download/releases/download/v0.10.0/Talk2Type-0.10.0-macOS-arm64.dmg.sha256">校验文件</a> 和安装包放到同一目录，进入该目录后在终端执行以下命令。</p>
+        <code>shasum -a 256 -c Talk2Type-0.10.0-macOS-arm64.dmg.sha256</code>
         <p>看到 OK 表示文件与发布的校验值一致。校验不能代替 Apple 公证。</p>
-        <code>84d8346503e9a221a44fb3dec6cc4acc5cb795b68c25967711651c0ae688d51b</code>
+        <code>70381e26df91fa592f188834955ef5102b7693e353609a512e518e9b45b695e8</code>
       </details>
       <details id="license"><summary>可以商用、修改或转发安装包吗？</summary>
         <p>© 2026 Matthew-ymz。自 0.3.1 版起，Talk2Type 自有软件采用 <a href="https://polyformproject.org/licenses/strict/1.0.0">PolyForm Strict License 1.0.0 ↗</a>。使用前请阅读并同意条款。允许非商业用途及教育机构、公共研究机构等条款列明的机构使用。普通营利企业的业务使用等超出许可范围的用途需另行取得授权。</p>
         <p>本许可不授予修改、制作衍生作品或再分发软件的权利。推荐给朋友时，请分享<a href="https://matthew-ymz.github.io/talk2type-download/">官方下载页</a>，不要转发或转售安装包。该许可不规定你自行创作的听写内容的权属。</p>
-        <p>英文原文见<a href="https://github.com/Matthew-ymz/talk2type-download/blob/v0.9.2/LICENSE">本版许可文件 ↗</a>。也可在 DMG 根目录打开 LICENSE.txt，或在应用菜单选择“Talk2Type → 软件许可…”。第三方组件和服务适用各自条款。</p>
+        <p>英文原文见<a href="https://github.com/Matthew-ymz/talk2type-download/blob/v0.10.0/LICENSE">本版许可文件 ↗</a>。也可在 DMG 根目录打开 LICENSE.txt，或在应用菜单选择“Talk2Type → 软件许可…”。第三方组件和服务适用各自条款。</p>
       </details>
       <details id="engines"><summary>不登录能用吗？怎么开启精炼改写？</summary>
         <p>可以。新安装默认使用「离线整理」，需要 Mac 已安装简体中文语音资源。想在线精炼改写，请先安装并登录对应的命令行工具，再在听写页右上角选择听写方式。</p>
@@ -113,7 +132,7 @@
       </details>
       <details id="backup"><summary>怎么在 Codex 额度不足时自动切换？</summary>
         <p>先用与 WorkBuddy 相同的腾讯账号登录 codebuddy。选用 Codex 时，打开「偏好设置 → Codex 额度紧张时改用 WorkBuddy」。可以选「额度用尽」，或把剩余额度设为 5%、10%、20% 或 30%。默认不自动切换。</p>
-        <p>例如选「剩余 ≤ 10%」，任一用量周期达到条件时，本次听写由 Apple 转写、WorkBuddy 的 HY4 Flash Free 润色。手动改写也会切换。后续检查到额度恢复，就自动用回 Codex。</p>
+        <p>例如选「剩余 ≤ 10%」，任一用量周期达到条件时，本次听写由 Qwen3 或 Apple 转写、WorkBuddy 的 HY4 Flash Free 润色。手动改写也会切换。后续检查到额度恢复，就自动用回 Codex。</p>
         <p>WorkBuddy 只接收文字，不调用付费录音转写工具。无法确认 Codex 额度或已提交的请求失败时，直接用离线稿，不会把同一句再发给另一家服务。</p>
       </details>
       <details id="learning"><summary>自动学习会读取什么？如何关闭？</summary>
@@ -121,8 +140,8 @@
         <p>两次独立记录出现相同的短词替换，才会自动写入个人词典。可以立即撤销或到词典中删除。打开「改写与学习」可关闭此功能。关闭历史记录不会自动关闭学习。</p>
       </details>
       <details id="privacy"><summary>语音、词典和历史记录会发到哪里？</summary>
-        <p>选择「离线整理」，录音和文字都留在这台 Mac 上。选择「Codex 听写」，结束后会把录音发给 Codex。若开启「随录音发送识别术语」，还会附上最多 12 个术语。</p>
-        <p>「Codex 仅润色」、WorkBuddy 和 Antigravity 由 Apple 离线转写，只把需要润色的文字发给所选服务。文字里可能包含纠错后的写法，开启术语核对时还可附上最多 6 个候选词。服务商及命令行工具可能保留请求记录。</p>
+        <p>选择「Qwen3 离线听写」或 Apple 的「离线整理」，录音和文字都留在这台 Mac 上。选择「Codex 听写」，结束后会把录音发给 Codex。若开启「随录音发送识别术语」，还会附上最多 12 个术语。</p>
+        <p>选「Qwen3 + Codex」或「Qwen3 + WorkBuddy」，Qwen3 在 Mac 上转写，只把需要润色的文字发给所选服务。使用 Apple 转写时也可以选择「Codex 仅润色」、WorkBuddy 或 Antigravity。文字里可能包含纠错后的写法，开启术语核对时还可附上最多 6 个候选词。服务商及命令行工具可能保留请求记录。</p>
         <p>窗口标题和光标附近的文字只在这台 Mac 上分析，不会原样附到请求中。应用默认保留最近 100 条原话与成稿，可以关闭、逐条删除或清空。应用不会上传整份词典或历史记录。</p>
       </details>
       <details><summary>快捷键没有反应，或文字没有粘贴怎么办？</summary>
@@ -135,12 +154,12 @@
 <footer class="wrap"><span>© 2026 Matthew-ymz · Talk2Type</span><a href="#license">软件许可</a><a href="https://github.com/Matthew-ymz/talk2type-download/releases">版本记录 ↗</a></footer>
 <script>
 const screenImage=document.getElementById('screen');
-const descriptions={desk:screenImage.alt,settings:'偏好设置中的 WorkBuddy 自动切换条件、Codex 模型与推理强度',behavior:'改写与学习设置，可分别选择力度、排版和上下文权限',history:'在这台 Mac 上搜索原话、修改成稿和重新改写',words:'个人词典中的示例纠错词'};
+const descriptions={desk:screenImage.alt,settings:'偏好设置里的下载 Qwen3 和导入已有权重按钮',behavior:'改写与学习设置，可分别选择力度、排版和上下文权限',history:'在这台 Mac 上搜索原话、修改成稿和重新改写',words:'个人词典中的示例纠错词'};
 const choices=document.querySelectorAll('[data-view]');
 for(const button of choices) button.addEventListener('click',()=>{
  const view=button.dataset.view;
  for(const b of choices)b.setAttribute('aria-pressed',String(b===button));
- screenImage.src=view+'.png?v=0.9.2';screenImage.alt=descriptions[view];
+ screenImage.src=view+'.png?v=0.10.0';screenImage.alt=descriptions[view];
  document.getElementById('zoom').href=screenImage.src;
  document.querySelector('.strip').hidden=view!=='desk';
 });
