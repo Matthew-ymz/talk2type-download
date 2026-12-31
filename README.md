@@ -1,12 +1,16 @@
-# Talk2Type 0.10.0 · Mac 测试版
+# Talk2Type 1.0.0 · Mac 测试版
 
-[下载页](https://matthew-ymz.github.io/talk2type-download/) · [0.10.0 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v0.10.0) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
+[下载页](https://matthew-ymz.github.io/talk2type-download/) · [1.0.0 安装包和校验文件](https://github.com/Matthew-ymz/talk2type-download/releases/tag/v1.0.0) · [所有版本](https://github.com/Matthew-ymz/talk2type-download/releases)
 
 适用于 Apple Silicon 和 macOS 26 或更高版本。本地签名测试版，未经 Apple 公证。升级前请先退出旧版。
 
-## 0.10.0 更新
+## 1.0.0 更新
 
-默认使用 Apple 语音资源。需要 Qwen3 时，在「偏好设置 → 离线语音识别」点「下载 Qwen3」，首次下载约 4.20 GB，可暂停后继续。安装完成后可选「Qwen3 离线听写」「Qwen3 + Codex」或「Qwen3 + WorkBuddy」。
+- 蓝牙耳机独立收音，避免切通话模式打断录音；中断 2 秒即提示并保留已录内容。
+- Qwen3 长录音提前分段转写（约 14 秒后按停顿预处理），单段成稿自然去圆点，显著缩短按回车后的等待时间。
+- 听写后改字自动学习个人词典：支持在精确输入框或应用内修改后记住同音词/专名，优先用于 Qwen3 和 Apple 离线识别。
+- 修复哔哩哔哩 Mac 客户端听写前后暂停与自动续播，避免误触发全局静音。
+- 默认使用 Apple 语音资源。需要 Qwen3 时，在「偏好设置 → 离线语音识别」点「下载 Qwen3」，首次下载约 4.20 GB，可暂停后继续。
 
 [安装步骤](https://matthew-ymz.github.io/talk2type-download/#qwen) · [查看匹配的模型版本](https://huggingface.co/mlx-community/Qwen3-ASR-1.7B-bf16) · [单独下载 BF16 权重（4.08 GB）](https://huggingface.co/mlx-community/Qwen3-ASR-1.7B-bf16/resolve/e1f6c266914abc5a46e8756e02580f834a6cf8a7/model.safetensors?download=true)
 
